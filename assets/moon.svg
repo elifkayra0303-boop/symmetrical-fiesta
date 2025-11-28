@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="g" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff9e6"/>
+      <stop offset="40%" stop-color="#fff1cc"/>
+      <stop offset="100%" stop-color="#e6d6a3"/>
+    </radialGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="transparent"/>
+  <g transform="translate(100,100)">
+    <!-- Main moon body -->
+    <circle cx="300" cy="300" r="300" fill="url(#g)"/>
+
+    <!-- Craters -->
+    <circle cx="180" cy="200" r="40" fill="#d9c78f" opacity="0.9"/>
+    <circle cx="380" cy="120" r="30" fill="#d9c78f" opacity="0.85"/>
+    <circle cx="420" cy="360" r="22" fill="#d9c78f" opacity="0.8"/>
+    <circle cx="260" cy="420" r="18" fill="#d9c78f" opacity="0.75"/>
+    <circle cx="340" cy="260" r="14" fill="#cbb27c" opacity="0.6"/>
+    <circle cx="460" cy="220" r="8" fill="#cbb27c" opacity="0.6"/>
+    <circle cx="140" cy="320" r="12" fill="#cbb27c" opacity="0.6"/>
+
+    <!-- Subtle inner shadow -->
+    <ellipse cx="320" cy="320" rx="260" ry="260" fill="black" opacity="0.06"/>
+  </g>
+</svg>
